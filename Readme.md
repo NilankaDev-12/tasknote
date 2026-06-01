@@ -125,7 +125,6 @@ npm run dev
 
 The frontend starts on `http://localhost:5173`.
 
-The frontend Axios instance points to `http://localhost:8080/api/v1` by default (see `src/api/axios.jsx`). If you're running the backend on port 5000 locally, update that base URL to `http://localhost:5000/api/v1`.
 
 ---
 
